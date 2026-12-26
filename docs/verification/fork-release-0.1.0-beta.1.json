@@ -1,0 +1,333 @@
+{
+  "captured_utc": "2026-12-26T15:54:18.832038+00:00",
+  "release": "0.1.0-beta.1",
+  "tested_source_commit": "d23d10a5086d96df325e30c97567d1e8f74665f7",
+  "upstream_base": "467bfeee10bc52754e248dfb74b6bf21a7c879c5",
+  "original_contribution_head": "5aef8a129637ba565afee0e904a5ebb1fb0efee6",
+  "boundary": "Clean-source beta ZIP extracted to a path with spaces; real browser workers and bundled loopback launcher. Subsequent evidence-only commits must preserve the complete packaged payload inventory.",
+  "candidate_archive_sha256": "80b203c3d9bc1ed220246cd8ac3a3939033579e86b41c9b5d195f5725dbcd36e",
+  "package": {
+    "files": 183,
+    "dirty": false,
+    "repeated_build_identical": true,
+    "repeat_archive_sha256": "80b203c3d9bc1ed220246cd8ac3a3939033579e86b41c9b5d195f5725dbcd36e",
+    "final_revision_and_download_hashes": "See the published release-manifest.json and SHA256SUMS assets; the final commit includes this evidence file."
+  },
+  "local_tests": {
+    "engine": {
+      "passed": 402,
+      "excluded": "real_file.test.mjs is a separate CLI requiring a model argument"
+    },
+    "workbench": {
+      "passed": 146
+    },
+    "site_build": {
+      "passed": 12
+    },
+    "release_boundaries": {
+      "passed": 2
+    }
+  },
+  "browser_cube": {
+    "browser": "159.0.4402.78",
+    "playwright": "1.58.2",
+    "boundary": "built local converter with real browser workers, localStorage, backup/restore, native download and thumbnails",
+    "steps": [
+      "saved two same-slicer printers with distinct nozzles and one named group",
+      "reloaded page and source file; targets and membership persisted",
+      "exported two distinct projects with real worker-rendered thumbnails; current setup retained",
+      "downloaded library backup and restored it after an edit",
+      "refused incompatible restore without replacing the saved library",
+      "restored two native Bambu snapshots and exported a four-printer group without changing the visible P1S setup"
+    ],
+    "bundle": "cube-with-band-Workshop-2-targets.zip",
+    "errors": []
+  },
+  "browser_parrot_and_launcher": {
+    "browser": "159.0.4402.78",
+    "boundary": "extracted ZIP through bundled Python launcher; headless Edge with real workers",
+    "bundle": "painted-custom-Workshop-2-targets.zip",
+    "status": "2 projects saved; 2 skipped. Review the ZIP report.",
+    "steps": [
+      "local launcher started from unrelated working directory",
+      "fork title and limits visible",
+      "restored saved library",
+      "actual nonlinear painted parrot exported for two Bambu printers",
+      "two incompatible stock Snapmaker targets explicitly skipped",
+      "Studio loaded real embedded converter",
+      "fork release notes and help opened"
+    ],
+    "errors": [],
+    "failedLocalResponses": []
+  },
+  "actual_exports": {
+    "archives": [
+      {
+        "source_sha256": "6c82f2ca9c919f1513a4cf9f653018553e8947f35bab5de9983a8e8b39bb6d14",
+        "project_sha256": "bbebc1dbeec27d222bd25aef9f10422c233b1f2b078ee96f087b2a5295efe5e5",
+        "kind": "cube",
+        "target": "snapmaker",
+        "thumbnail_count": 2,
+        "triangles": 36,
+        "filament_leaves": {
+          "1": 12
+        },
+        "max_coordinate_error_mm": 2.162500578606341e-08,
+        "translation_mm": [
+          7.500008000000008,
+          8.000008000000008,
+          0
+        ],
+        "output_sha256": "bbebc1dbeec27d222bd25aef9f10422c233b1f2b078ee96f087b2a5295efe5e5"
+      },
+      {
+        "source_sha256": "6c82f2ca9c919f1513a4cf9f653018553e8947f35bab5de9983a8e8b39bb6d14",
+        "project_sha256": "a703f252a84e244028380cf21143a841234d4b3de8450f7c717fd98117161dea",
+        "kind": "cube",
+        "target": "snapmaker",
+        "thumbnail_count": 2,
+        "triangles": 36,
+        "filament_leaves": {
+          "1": 12
+        },
+        "max_coordinate_error_mm": 2.162500578606341e-08,
+        "translation_mm": [
+          7.500008000000008,
+          8.000008000000008,
+          0
+        ],
+        "output_sha256": "a703f252a84e244028380cf21143a841234d4b3de8450f7c717fd98117161dea"
+      },
+      {
+        "source_sha256": "6c82f2ca9c919f1513a4cf9f653018553e8947f35bab5de9983a8e8b39bb6d14",
+        "project_sha256": "ad21658ff19cc428a52658d823f0e5013db77215048ebe3fb2015c39db8e2e0b",
+        "kind": "cube",
+        "target": "bambu",
+        "thumbnail_count": 2,
+        "triangles": 36,
+        "filament_leaves": {
+          "1": 12
+        },
+        "max_coordinate_error_mm": 2.162500578606341e-08,
+        "translation_mm": [
+          8.000000008223651e-06,
+          8.000000008223651e-06,
+          0
+        ],
+        "output_sha256": "ad21658ff19cc428a52658d823f0e5013db77215048ebe3fb2015c39db8e2e0b"
+      },
+      {
+        "source_sha256": "6c82f2ca9c919f1513a4cf9f653018553e8947f35bab5de9983a8e8b39bb6d14",
+        "project_sha256": "ad2be5263cca30180a202eb84bf9278ed4a4db6d3b9009a4299ea8516dda8c5f",
+        "kind": "cube",
+        "target": "bambu",
+        "thumbnail_count": 2,
+        "triangles": 36,
+        "filament_leaves": {
+          "1": 12
+        },
+        "max_coordinate_error_mm": 2.162500578606341e-08,
+        "translation_mm": [
+          8.000000008223651e-06,
+          8.000000008223651e-06,
+          0
+        ],
+        "output_sha256": "ad2be5263cca30180a202eb84bf9278ed4a4db6d3b9009a4299ea8516dda8c5f"
+      },
+      {
+        "source_sha256": "6c82f2ca9c919f1513a4cf9f653018553e8947f35bab5de9983a8e8b39bb6d14",
+        "project_sha256": "81edc244812f4f33d458ab683b015e477cae30c02ed0d4f507397a45fef4c7a8",
+        "kind": "cube",
+        "target": "snapmaker",
+        "thumbnail_count": 2,
+        "triangles": 36,
+        "filament_leaves": {
+          "1": 12
+        },
+        "max_coordinate_error_mm": 2.162500578606341e-08,
+        "translation_mm": [
+          7.500008000000008,
+          8.000008000000008,
+          0
+        ],
+        "output_sha256": "81edc244812f4f33d458ab683b015e477cae30c02ed0d4f507397a45fef4c7a8"
+      },
+      {
+        "source_sha256": "6c82f2ca9c919f1513a4cf9f653018553e8947f35bab5de9983a8e8b39bb6d14",
+        "project_sha256": "9a36d8e53d3720c22431327410a99b127cc5c6b20d9032f5820675649caefd80",
+        "kind": "cube",
+        "target": "snapmaker",
+        "thumbnail_count": 2,
+        "triangles": 36,
+        "filament_leaves": {
+          "1": 12
+        },
+        "max_coordinate_error_mm": 2.162500578606341e-08,
+        "translation_mm": [
+          7.500008000000008,
+          8.000008000000008,
+          0
+        ],
+        "output_sha256": "9a36d8e53d3720c22431327410a99b127cc5c6b20d9032f5820675649caefd80"
+      },
+      {
+        "source_sha256": "baaa0cf7053414a20591a4809f47f03ee557cd246f70d9cf2ec5a405b11fbeb8",
+        "project_sha256": "c2fa4ef490066cb11e6c703746c127337ea508669648b55604a74df0e0c5cf62",
+        "kind": "parrot",
+        "target": "bambu",
+        "thumbnail_count": 2,
+        "triangles": 81686,
+        "materials": 0,
+        "gradients": 5,
+        "xy_translation_mm": [
+          -35.92669279331864,
+          -8.0
+        ],
+        "maximum_coordinate_error_mm": 1.4210854715202004e-14,
+        "coordinate_tolerance_mm": 1e-06,
+        "output_sha256": "c2fa4ef490066cb11e6c703746c127337ea508669648b55604a74df0e0c5cf62"
+      },
+      {
+        "source_sha256": "baaa0cf7053414a20591a4809f47f03ee557cd246f70d9cf2ec5a405b11fbeb8",
+        "project_sha256": "f593ecbccdeee50e2f8088bc1b048696eaafb57dc33fcfdac810f01615fd9633",
+        "kind": "parrot",
+        "target": "bambu",
+        "thumbnail_count": 2,
+        "triangles": 81686,
+        "materials": 0,
+        "gradients": 5,
+        "xy_translation_mm": [
+          -35.92669279331864,
+          -8.0
+        ],
+        "maximum_coordinate_error_mm": 1.4210854715202004e-14,
+        "coordinate_tolerance_mm": 1e-06,
+        "output_sha256": "f593ecbccdeee50e2f8088bc1b048696eaafb57dc33fcfdac810f01615fd9633"
+      }
+    ],
+    "slices": [
+      {
+        "project": "cube-0-0.3mf",
+        "target": "snapmaker",
+        "exit_code": 0,
+        "engine_sha256": "011109a220f16ba64e8d60d6bd0dc419b34ca1c3cbc2b76d7c097788f3ef9d75",
+        "gcode_sha256": "495e236bb3b70c6e10990e53f28821af3518f01089a1c5130812f46048d7d7dc",
+        "model_tools": [
+          "0"
+        ]
+      },
+      {
+        "project": "cube-0-1.3mf",
+        "target": "snapmaker",
+        "exit_code": 0,
+        "engine_sha256": "011109a220f16ba64e8d60d6bd0dc419b34ca1c3cbc2b76d7c097788f3ef9d75",
+        "gcode_sha256": "14d9f45b2c236faddec5ed539a0b7a53ab507cf9f06c522bd16e7e0f70c9819c",
+        "model_tools": [
+          "0"
+        ]
+      },
+      {
+        "project": "cube-1-2.3mf",
+        "target": "bambu",
+        "exit_code": 0,
+        "engine_sha256": "73e626fc06484a38f2b26a5e4e21a1a7d80ba2969ad3993d497bc7d21b34a129",
+        "gcode_sha256": "57b0559f0becc54423da945242594141a87b8da4f3fefd2627cf32414a60c152",
+        "model_tools": [
+          "0"
+        ]
+      },
+      {
+        "project": "cube-1-3.3mf",
+        "target": "bambu",
+        "exit_code": 0,
+        "engine_sha256": "73e626fc06484a38f2b26a5e4e21a1a7d80ba2969ad3993d497bc7d21b34a129",
+        "gcode_sha256": "3214ef0e1a9e2181d2b47dabef5d2051a9a2eb8a1ecb3ee24e472ea14c16f025",
+        "model_tools": [
+          "0"
+        ]
+      },
+      {
+        "project": "cube-1-4.3mf",
+        "target": "snapmaker",
+        "exit_code": 0,
+        "engine_sha256": "011109a220f16ba64e8d60d6bd0dc419b34ca1c3cbc2b76d7c097788f3ef9d75",
+        "gcode_sha256": "3695e20db0ebdfbd8108f6a8d01f60d25f49e3287c7bb5129e0725ea7c004db2",
+        "model_tools": [
+          "0"
+        ]
+      },
+      {
+        "project": "cube-1-5.3mf",
+        "target": "snapmaker",
+        "exit_code": 0,
+        "engine_sha256": "011109a220f16ba64e8d60d6bd0dc419b34ca1c3cbc2b76d7c097788f3ef9d75",
+        "gcode_sha256": "f45657df54b7beb4cd837b793f87ce5bb9bca633911f9653427e007f43591721",
+        "model_tools": [
+          "0"
+        ]
+      },
+      {
+        "project": "parrot-0-6.3mf",
+        "target": "bambu",
+        "exit_code": 0,
+        "engine_sha256": "73e626fc06484a38f2b26a5e4e21a1a7d80ba2969ad3993d497bc7d21b34a129",
+        "gcode_sha256": "0c346a53e5c4112874247751f19cc982360926212495564a26fca28a12e80522",
+        "model_tools": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "project": "parrot-0-7.3mf",
+        "target": "bambu",
+        "exit_code": 0,
+        "engine_sha256": "73e626fc06484a38f2b26a5e4e21a1a7d80ba2969ad3993d497bc7d21b34a129",
+        "gcode_sha256": "6a9e7ef64025717a21dfe1bebdca74c6887f876a0932ac8f24c8e26d8baa725d",
+        "model_tools": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "runtime_versions": {
+    "node": "24.19.0",
+    "python": "3.14.7",
+    "bambu_studio": "2.9.1.70",
+    "stock_snapmaker_orca": "2.4.2",
+    "playwright": "1.58.2"
+  },
+  "checks": [
+    "Both input hashes recorded by independent archive checks.",
+    "Six cube browser downloads and two painted-parrot browser downloads retained geometry/painting and nonblank thumbnails.",
+    "All eight downloaded projects sliced successfully. Cube uses one model tool; parrot uses four.",
+    "Two stock Snapmaker targets rejected the parrot advanced gradient representation explicitly in the bundle report.",
+    "Python launcher starts from an unrelated working directory and serves only site/. JavaScript has module MIME type.",
+    "Archive payload excludes models, tests, node_modules, repository/private state; GPL, notices and font license included.",
+    "Fresh browser profiles; no existing printer contacted; no GPU driver changes.",
+    "Original contribution branches unchanged; fork main remains a descendant of upstream main."
+  ],
+  "test_choice": "Deterministic archive invariants vary file creation order, timestamps and parent paths. Existing browser journeys exercise saved targets and restoration. Bombadil was considered; no new interactive model behavior is introduced, so existing bounded browser journeys plus archive/launcher boundary checks were used.",
+  "limits": [
+    "No physical print",
+    "Windows Edge qualified; other browsers and operating systems unqualified",
+    "No custom native slicer binary bundled or retested as part of this browser release",
+    "Historical four-slicer acceptance is linked separately; this release freshly slices only Bambu and stock Snapmaker downloads",
+    "Full commercial parity, automatic all-plate groups, per-target rotation and installed-printer discovery remain unfinished"
+  ],
+  "commands": [
+    "node --test web/tests/*.test.mjs (exclude real_file.test.mjs)",
+    "npm test --prefix experiments/workbench",
+    "python -m unittest discover -s tests -p test_site_build.py",
+    "python -m unittest discover -s tests -p test_fork_release.py",
+    "python tools/build_fork_release.py --out <new-artifact-directory>",
+    "python tools/verify_fork_release.py <release.zip> <new-extraction-directory>",
+    "node tools/check-printer-targets-browser.mjs <playwright/index.mjs> <extracted/site> tests/fixtures/height-range-settings/cube-with-band.3mf <new-cube-downloads> <edge.exe> <saved-target-library.json> quick-convert.html",
+    "node tools/check-fork-release-browser.mjs <playwright/index.mjs> <extracted-package> <actual-painted-parrot.3mf> <saved-target-library.json> <new-parrot-downloads> <edge.exe>",
+    "python tools/verify-fork-release-exports.py <cube.3mf> <cube-downloads> <parrot.3mf> <parrot-downloads> <new-output> <bambu.exe> <stock-snapmaker.exe>"
+  ]
+}
