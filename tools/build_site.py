@@ -36,10 +36,11 @@ DEFAULT_OUT = ROOT / "dist"
 # it is one of the two pages.  Nothing else in `web/` is published.
 ASSET_SUFFIXES = frozenset({".js", ".css", ".wasm", ".svg", ".ico", ".woff",
                             ".woff2", ".png"})
-PAGES = frozenset({"index.html", "recolour.html"})
+PAGES = frozenset({"index.html", "recolour.html", "extension-privacy.html"})
 # Reviewed extension packages, with upstream licences included. Other ZIPs
 # (including model bundles) must never be swept into a site build.
-DOWNLOADS = frozenset({"downloads/makerworld-yab3d-review-1.5.3.4.zip",
+DOWNLOADS = frozenset({"downloads/makerworld-yab3d-1.5.4.0.zip",
+                       "downloads/makerworld-yab3d-review-1.5.3.4.zip",
                        "downloads/makerworld-yab3d-review-1.5.3.5.zip",
                        "downloads/makerworld-yab3d-review-1.5.3.6.zip"})
 # Directories under `web/` that are development scaffolding, and file name

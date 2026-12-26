@@ -1,0 +1,34 @@
+name: Fork checks
+on:
+  push:
+    branches: [main, 'fork/**']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  browser-release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: experiments/workbench/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: npm ci --prefix experiments/workbench
+      - name: Engine tests
+        run: node --input-type=module -e "import {readdirSync} from 'node:fs'; import {spawnSync} from 'node:child_process'; const files=readdirSync('web/tests').filter(n=>n.endsWith('.test.mjs')&&n!=='real_file.test.mjs').map(n=>'web/tests/'+n); process.exit(spawnSync(process.execPath,['--test',...files],{stdio:'inherit'}).status??1);"
+      - run: npm test --prefix experiments/workbench
+      - run: python -m unittest discover -s tests -p test_site_build.py
+      - run: python -m unittest discover -s tests -p test_fork_release.py
+      - name: Build release package
+        run: python tools/build_fork_release.py --out "$RUNNER_TEMP/release"
+      - name: Verify release package
+        run: python tools/verify_fork_release.py "$RUNNER_TEMP/release/dracars-3mf-workbench-0.1.0-beta.1.zip" "$RUNNER_TEMP/extracted"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dracars-3mf-workbench-beta
+          path: ${{ runner.temp }}/release/

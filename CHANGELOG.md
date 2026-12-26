@@ -1,3 +1,9 @@
+## 0.1.0-beta.1 - First independent Dracars beta
+
+- Independent fork identity, local launcher, reproducible release ZIP, file hashes and upstream handback guidance.
+- Preserves the cumulative conversion work through saved printer targets and groups. Read docs/releases/0.1.0-beta.1.md for qualified scope and limits.
+- Stock Snapmaker remains distinct from the separately required native-gradient fork. Group downloads cover the selected plate.
+
 ## 2.7.35 — Undo for region edits, spot preview, quicker Apply
 
 - **Undo covers joins, divisions and spots.** In Split → By shape, Undo now steps back through joined regions, divided regions and cut spots as well as selections and colours.

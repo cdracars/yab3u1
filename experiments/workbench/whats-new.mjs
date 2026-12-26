@@ -16,7 +16,7 @@ export function parseChangelog(text, limit = 10) {
   const releases = [];
   let current = null;
   for (const raw of String(text).split(/\r?\n/)) {
-    const line = raw.trimEnd(), head = /^##\s+(\d+(?:\.\d+)+)\s*(?:[—–-]\s*(.*))?$/.exec(line);
+    const line = raw.trimEnd(), head = /^##\s+(\d+(?:\.\d+)+(?:-[0-9A-Za-z.-]+)?)\s*(?:[—–-]\s*(.*))?$/.exec(line);
     if (head) { if (releases.length >= limit) break; current = { version: head[1], title: (head[2] || '').trim(), blocks: [] }; releases.push(current); continue; }
     if (!current || !line.trim() || /^#/.test(line)) continue;
     const item = /^\s*[-*]\s+(.*)$/.exec(line), last = current.blocks[current.blocks.length - 1];

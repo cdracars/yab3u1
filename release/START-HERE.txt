@@ -1,0 +1,46 @@
+Dracars 3MF Workbench 0.1.0-beta.1
+
+An independently maintained GPL-3.0 fork of rendez2k's YAB3D.
+Source and updates: https://github.com/cdracars/yab3u1
+
+1. Extract the entire ZIP into a folder.
+2. Install Python 3.10 or later if needed. No Python packages are required.
+3. Windows: double-click "Start Workbench.cmd".
+   macOS/Linux: run python3 launch.py in this folder.
+4. Keep the launcher window open. Open a 3MF in the converter, choose the
+   destination, review warnings, and download. Open and slice it in your slicer.
+
+The launcher opens http://127.0.0.1:8765/quick-convert.html.
+The Studio interface is at http://127.0.0.1:8765/index.html.
+Do not open HTML files directly using file://; browser workers need HTTP.
+Ctrl+C in the launcher window stops the server.
+
+Requirements: a current Edge, Chrome or Firefox browser with JavaScript and
+WebGL enabled. Release acceptance used Edge on Windows; other browsers and
+operating systems have not been qualified for this release.
+
+Models are processed locally. Official Bambu printer choices need internet
+access to fetch profiles. Previously saved Bambu target snapshots can be used
+offline. External links and the upstream MakerWorld extension need internet;
+that extension is not configured or qualified for this fork.
+
+Saved printer targets and groups belong to this browser and origin. Use their
+JSON backup before clearing browser data or changing port/browser/machine.
+The launcher serves only site/, on this machine. No slicer is bundled or run.
+
+Stock Snapmaker 2.4.2 cannot read exact nonlinear/part gradient extensions.
+Keep the custom fork option off for stock Snapmaker. The converter refuses
+unsupported cases. The experimental native Snapmaker build is separate and
+is not included here. Do not assume that capability is present in stock Orca.
+
+Group downloads cover the selected source plate. Automatic all-plate groups,
+per-printer rotation and generic installed-printer discovery are unfinished.
+Recolour previews are estimates. Review toolpaths, supports, filament slots,
+purge towers and printer clearance before printing. No physical print was
+performed as part of this release acceptance.
+
+Detailed scope, evidence and known limits:
+https://github.com/cdracars/yab3u1/blob/main/docs/releases/0.1.0-beta.1.md
+
+LICENSE, THIRD_PARTY_NOTICES.txt and fonts/OFL.txt travel with the site.
+Original YAB3D: https://github.com/rendez2k/yab3u1

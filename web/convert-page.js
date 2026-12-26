@@ -28,7 +28,7 @@ import {createTextureImport} from './shared/textureImport.js';
 import {mountPrinterTargets} from './shared/printerTargetsPanel.js';
 import {configurePrinterTarget} from './shared/printerTargets.js';
 
-const VERSION = "2.7.35";
+const VERSION = "0.1.0-beta.1";
 const LABELS = {snapmaker:"Snapmaker Orca (U1)", bambu:"Bambu Studio", orca:"OrcaSlicer", prusa:"PrusaSlicer", ...ORCA_FAMILY};
 const ALSO = [...TARGETS, ...Object.keys(ORCA_FAMILY)];
 const $ = (id) => document.getElementById(id);

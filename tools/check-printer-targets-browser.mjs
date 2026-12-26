@@ -5,7 +5,7 @@ import http from 'node:http';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {resolve,join,sep} from 'node:path';
 import {pathToFileURL} from 'node:url';
-const [runtime,sitePath,inputPath,outputPath,executablePath,profileLibrary]=process.argv.slice(2);
+const [runtime,sitePath,inputPath,outputPath,executablePath,profileLibrary,entry='']=process.argv.slice(2);
 if(!executablePath)throw Error('usage: playwright-module built-site actual.3mf fresh-output browser.exe');
 const {chromium}=await import(pathToFileURL(resolve(runtime)).href);
 const site=resolve(sitePath),input=resolve(inputPath),output=resolve(outputPath);
@@ -26,7 +26,7 @@ try {
  const page=await browser.newPage({viewport:{width:1440,height:1100},acceptDownloads:true});
  page.on('pageerror',error=>errors.push(error.message));
  const origin=`http://127.0.0.1:${server.address().port}`;
- await page.goto(origin);
+ await page.goto(`${origin}/${entry}`);
  const panel=page.locator('#savedprintertargets'),field=key=>panel.locator(`[data-targets="${key}"]`);
  async function load(){await page.locator('#convertfile').setInputFiles(input);await page.locator('#convertpick').waitFor({state:'visible',timeout:60000});
   await page.locator('#convertstatus[data-busy="false"]').waitFor({timeout:60000});}

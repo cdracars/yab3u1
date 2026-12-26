@@ -3,7 +3,8 @@
 The goal is a maintained, local, open-source alternative to 3MF Translator.
 This branch has tested conversion behavior beyond the public YAB release, but
 it does not yet replace the commercial app's complete printer-target workflow.
-The contribution remains in [PR #81](https://github.com/rendez2k/yab3u1/pull/81).
+This fork is maintained independently at [cdracars/yab3u1](https://github.com/cdracars/yab3u1).
+The original contribution remains available in [PR #81](https://github.com/rendez2k/yab3u1/pull/81).
 
 ## Conversion coverage
 

@@ -37,6 +37,8 @@ PUBLIC_FILES = (
     "icon.ico",
     "index.html",
     "recolour.html",
+    "extension-privacy.html",
+    "downloads/makerworld-yab3d-1.5.4.0.zip",
     "recolour.js",
     "local-printer.js",
     "shared/printer.js",
@@ -110,6 +112,44 @@ PUBLIC_FILES = (
     "shared/vendor/prusa-fdm/yule-nielsen.js",
     "shared/vendor/prusa-fdm/prusa-fdm-mixer.js",
     "zip.js",
+    "shared/blendEditor.js",
+    "shared/blendRecipes.js",
+    "shared/bundlePanel.js",
+    "shared/colourPriorities.js",
+    "shared/dualWall.js",
+    "shared/exportPlan.js",
+    "shared/filamentBundles.js",
+    "shared/filamentIdentity.js",
+    "shared/fineBlend.js",
+    "shared/focusBrush.js",
+    "shared/focusPicking.js",
+    "shared/focusRegions.js",
+    "shared/innerWallMix.js",
+    "shared/layerFeatures.js",
+    "shared/modelMaterials.js",
+    "shared/modifierVolumes.js",
+    "shared/multiPlateProject.js",
+    "shared/nativeBlends.js",
+    "shared/nativeMixing.js",
+    "shared/packMatch.js",
+    "shared/paintSpecks.js",
+    "shared/plateCollection.js",
+    "shared/previewNormals.js",
+    "shared/primeTower.js",
+    "shared/printerTargets.js",
+    "shared/printerTargetsPanel.js",
+    "shared/prusaVolumes.js",
+    "shared/quickBlend.js",
+    "shared/selectionUsage.js",
+    "shared/settingsFile.js",
+    "shared/sourceTags.js",
+    "shared/stlImport.js",
+    "shared/swatchReader.js",
+    "shared/swatchStrip.js",
+    "shared/topInterweave.js",
+    "shared/volumeSettings.js",
+    "shared/wallComparison.js",
+    "shared/wallComparisonPanel.js",
 )
 
 # Nothing in the published site may carry any of these markers.
@@ -213,7 +253,7 @@ class SiteBuild(unittest.TestCase):
         done = run_build(self.out)
         self.assertEqual(done.returncode, 0, done.stderr)
         pages = sorted(name for name in os.listdir(self.out) if name.endswith(".html"))
-        self.assertEqual(pages, ["index.html", "recolour.html"])
+        self.assertEqual(pages, ["extension-privacy.html", "index.html", "recolour.html"])
         reference = re.compile(r'(?:src|href)="([^"]+)"')
         for page in pages:
             with open(os.path.join(self.out, page), encoding="utf-8") as fh:
@@ -221,7 +261,10 @@ class SiteBuild(unittest.TestCase):
             for ref in reference.findall(text):
                 if ref.startswith(("http:", "https:", "mailto:", "#")):
                     continue
-                self.assertTrue(os.path.isfile(os.path.join(self.out, ref)),
+                asset = ref.lstrip('/')
+                if not asset or asset.endswith('/'):
+                    asset += 'index.html'
+                self.assertTrue(os.path.isfile(os.path.join(self.out, asset)),
                                 f"{page} refers to {ref}, which the build left out")
 
     def test_a_png_asset_ships_byte_for_byte(self):
