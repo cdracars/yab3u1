@@ -29,7 +29,8 @@ try {
  await page.evaluate(value=>localStorage.setItem('yab3d-printer-targets-v1',JSON.stringify(value)),library);
  await page.reload();
  await page.locator('#convertfile').setInputFiles(resolve(inputPath));
- await page.locator('#convertpick').waitFor({state:'visible',timeout:60000});
+ try {await page.locator('#convertpick').waitFor({state:'visible',timeout:60000});}
+ catch(error){await writeFile(join(output,'load-failure.json'),JSON.stringify({errors,status:await page.locator('#convertstatus').textContent(),log},null,2));throw error;}
  await page.locator('#convertstatus[data-busy="false"]').waitFor({timeout:60000});
  const panel=page.locator('#savedprintertargets');await panel.locator('summary').click();
  await panel.locator('[data-targets="group"]').selectOption({label:'Workshop'});
