@@ -58,6 +58,13 @@ Saved browser data belongs to the origin. Moving from 8765 to 18765 does not
 automatically migrate it: restore a saved target-library JSON backup if needed.
 The installer does not inspect, copy or clear personal browser profiles.
 
+The Windows Start menu and Dracars Launcher are separate catalogs. Register the
+managed installation in the latter with `tools/Register-DracarsLauncher.ps1`.
+It creates a shortcut in the existing DracarsTaskbar dashboard directory. The
+entry reuses the running Workbench server or starts the managed version with
+file logging before opening the browser. It refuses to reuse an unrelated app
+on that port. Close and reopen the Dracars launcher to refresh its visible list.
+
 ## Reproduce
 
 The existing `check-printer-targets-browser.mjs` and

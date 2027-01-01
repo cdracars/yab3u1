@@ -11,6 +11,7 @@ from pathlib import Path
 import runpy
 import tempfile
 import os
+import shutil
 
 verify = runpy.run_path(str(Path(__file__).with_name('verify_fork_release.py')))['verify']
 START = '''import json
@@ -61,6 +62,7 @@ def install(archive, root):
                  'version': receipt['version'], 'source_commit': receipt['source_commit'], 'archive_sha256': digest,
                  'port': previous.get('port', 18765)}
         (root / 'start.py').write_text(START, encoding='utf-8')
+        shutil.copyfile(Path(__file__).with_name('open_installed_workbench.py'), root / 'open.py')
         activate(root, state)
     return state
 
